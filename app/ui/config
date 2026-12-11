@@ -1,0 +1,14 @@
+{
+    ".url": {
+        "hermes-panel.Application": {
+            "title": "Hermes Panel",
+            "icon": "images/{0}.png",
+            "type": "iframe",
+            "protocol": "",
+            "gatewayPrefix": "/app/hermes-panel",
+            "gatewaySocket": "hermes-panel.sock",
+            "url": "/app/hermes-panel",
+            "allUsers": true
+        }
+    }
+}

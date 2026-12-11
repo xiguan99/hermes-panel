@@ -1,0 +1,4 @@
+dist/
+*.fpk
+*.fpk.sha256
+app/.venv/
